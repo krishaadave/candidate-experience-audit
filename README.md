@@ -14,6 +14,10 @@
 
 Candidate experience is usually measured after the fact, with a survey sent to people who already have a reason to be polite. The posting is where the experience starts, and it is the one part a recruiter controls completely.
 
+## The sample
+
+75 live postings collected on 25 December 2026: Indian job boards (Naukri 8, Built In 4, foundit 3, Internshala 3, Apna 2, Shine 1, MNJ 3) and company career pages and applicant tracking boards (51 postings across 43 hosts). A convenience sample of what was live that day, not a designed sample of the market. Every posting URL and coded field is in the dataset in [talent-acquisition-market-study](https://github.com/krishaadave/talent-acquisition-market-study), so any score here can be re-derived.
+
 ## What I did
 
 - Wrote seven yes/no checks a candidate needs answered before spending an hour on an application.
@@ -68,4 +72,4 @@ class E,F out
 
 ## Limitations
 
-The audit scores what a posting contains, not how good the job is, and it cannot see whether the company actually replies. Seven checks is a short instrument: reproducible and fair across boards, but not a validated measure of candidate experience.
+The audit scores what a posting contains, not how good the job is, and it cannot see whether the company actually replies. Seven checks is a short instrument: reproducible and fair across boards, but not a validated measure of candidate experience. The rewrite standard has eight items; the eighth (a first-90-days section) is a recommendation and is not scored, because no posting in the corpus has one. The ten-bullet and 800-word thresholds are editorial rules taken from the corpus distribution, not validated cut-offs.
