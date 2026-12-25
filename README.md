@@ -62,7 +62,7 @@ class E,F out
 | File | What it is |
 | --- | --- |
 | `candidate-experience-audit.pdf` | Checks, pass rates, score distribution, best and worst, rewrite standard |
-| `charts/candidate-experience-scores.png` | Score distribution chart |
+| `candidate-experience-scores.png` | Score distribution chart |
 
 ## Limitations
 
