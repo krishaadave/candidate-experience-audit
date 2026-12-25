@@ -1,4 +1,4 @@
-# What 75 job ads tell a candidate before they apply
+# What 117 job ads tell a candidate before they apply
 
 <p>![status](https://img.shields.io/badge/status-complete-0E2A38) ![checks](https://img.shields.io/badge/checks-7%20per%20posting-B4552F) ![mean%20score](https://img.shields.io/badge/mean%20score-2.7%20of%207-0E2A38)</p>
 
@@ -6,7 +6,7 @@
 >
 > A seven-check audit of the postings themselves, scored posting by posting, plus the rewrite standard I would hold a job ad to.
 
-> **Data: real and public.** The same 75 live postings collected on 25 December 2026, scored on fields coded by hand. Every posting URL and every coded field is in the dataset in `talent-acquisition-market-study`.
+> **Data: real and public.** The same 75 live postings collected on 25 December 2026, plus 42 more on 26 December 2026, scored on fields coded by hand. Every posting URL and every coded field is in the dataset in `talent-acquisition-market-study`.
 
 ![Postings by candidate-experience score](candidate-experience-scores.png)
 
