@@ -6,6 +6,8 @@
 >
 > A seven-check audit of the postings themselves, scored posting by posting, plus the rewrite standard I would hold a job ad to.
 
+> **Data: real and public.** The same 75 live postings collected on 25 December 2026, scored on fields coded by hand. Every posting URL and every coded field is in the dataset in `talent-acquisition-market-study`.
+
 ![Postings by candidate-experience score](candidate-experience-scores.png)
 
 ## The problem
