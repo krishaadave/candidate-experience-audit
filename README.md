@@ -45,6 +45,25 @@ Candidate experience is usually measured after the fact, with a survey sent to p
 | 4 | 11 |
 | 5 | 3 |
 
+## A second day, on the same boards
+
+The 75-posting audit is one day's snapshot. The same boards were collected again on 26 December 2026: 42 postings, 22 from Internshala and 20 from Naukri at the zero-experience filter, coded with the same seven checks and the same rules.
+
+| Check | Day 1, 75 postings | Day 2, 42 postings | Internshala, 22 | Naukri, 20 |
+| --- | --- | --- | --- | --- |
+| Salary or band published | 13% | 64% | 100% | 25% |
+| Response timeline promised | 0% | 2% | 5% | 0% |
+| Freshers explicitly welcome | 25% | 52% | 59% | 45% |
+| Experience line stated | 87% | 81% | 68% | 95% |
+| Equal-opportunity line | 13% | 12% | 0% | 25% |
+| Ten bullets or fewer | 64% | 52% | 86% | 15% |
+| Under 800 words | 71% | 88% | 91% | 85% |
+| Mean score of 7 | 2.73 | 3.52 | 4.09 | 2.90 |
+
+The headline holds and the rest is board-shaped. Not one Naukri posting promises a response timeline and only one Internshala posting does, so the zero-timeline finding survives a second day. Salary disclosure is a property of the board rather than the employer: every Internshala listing publishes a band because the form has a field for it, while three in four Naukri listings publish nothing. Day 2 looks better on salary only because the mix moved towards the board that forces disclosure. Bullet count runs the other way, because Naukri's requirement lists are long.
+
+For a candidate, where a posting is published decides what it tells you. For an employer, a house style applied on every board is what changes this, because no individual recruiter controls the form.
+
 ## How it works
 
 ```mermaid
