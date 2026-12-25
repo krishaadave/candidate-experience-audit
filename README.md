@@ -1,33 +1,69 @@
 # What 75 job ads tell a candidate before they apply
 
-A seven-check audit of the postings themselves, scored posting by posting, plus the rewrite standard I would hold an ad to.
+<p>![status](https://img.shields.io/badge/status-complete-0E2A38) ![checks](https://img.shields.io/badge/checks-7%20per%20posting-B4552F) ![mean%20score](https://img.shields.io/badge/mean%20score-2.7%20of%207-0E2A38)</p>
 
-**In this repository**
-- `candidate-experience-audit.pdf` — the checks, the pass rates, the score distribution, what the best and worst postings do, and the rewrite standard
-- The per-posting scores come from the coded dataset in the `talent-acquisition-market-study` repository
+> ## The average posting answers 2.7 of 7 things a candidate needs.
+>
+> A seven-check audit of the postings themselves, scored posting by posting, plus the rewrite standard I would hold a job ad to.
+
+![Postings by candidate-experience score](candidate-experience-scores.png)
 
 ## The problem
 
-Candidate experience is usually measured after the fact, with a survey sent to people who already have a reason to be polite. The posting is where the experience starts, and it is the one part a recruiter controls completely. If the ad does not say the salary, the timeline, or whether a fresher may apply, the candidate fills the gap with a guess, and the guess is usually that the company is disorganised.
+Candidate experience is usually measured after the fact, with a survey sent to people who already have a reason to be polite. The posting is where the experience starts, and it is the one part a recruiter controls completely.
 
 ## What I did
 
-- Wrote seven yes/no checks a candidate needs answered before spending an hour on an application: salary published, response timeline promised, freshers explicitly welcome, stated experience of two years or less, equal-opportunity statement, ten requirement bullets or fewer, under 800 words.
-- Scored all 75 postings in the corpus against them, using fields already coded by hand, so the result is reproducible rather than an impression.
-- Ranked the postings, read the top and bottom of the ranking, and wrote a rewrite standard from what separates them.
+- Wrote seven yes/no checks a candidate needs answered before spending an hour on an application.
+- Scored all 75 postings against them, using fields already coded by hand, so the result is reproducible.
+- Ranked the postings, read the top and bottom, and wrote a rewrite standard from what separates them.
 
-## What I found
+## Results
 
-- The average posting scores **2.7 out of 7**.
-- **0 of 75 postings promise any response timeline.** Not one gives a date, a window, or a "we will contact only shortlisted candidates" line.
-- **10 of 75 publish a salary** (13%). **19 of 75** say freshers may apply (25%). **10 of 75** carry an equal-opportunity statement (13%).
-- **27 of 75 postings score two or less.** Three reach five, and all three are fresher-tagged listings on one board, which suggests the fix is a house style rather than an individual recruiter's effort.
-- The two zero-scoring postings are senior employer-branding roles: the roles are about employer brand and the ads do nothing for it.
+| Check | Pass rate |
+| --- | --- |
+| Salary figure or band published | 13% |
+| Response timeline promised | **0%** |
+| Freshers explicitly welcome | 25% |
+| Stated experience two years or less | 87% |
+| Equal-opportunity statement | 13% |
+| Ten requirement bullets or fewer | 64% |
+| Under 800 words | 71% |
 
-## The rewrite standard
+| Score out of 7 | Postings |
+| --- | --- |
+| 0 | 2 |
+| 1 | 6 |
+| 2 | 19 |
+| 3 | 34 |
+| 4 | 11 |
+| 5 | 3 |
 
-Salary or band in, or a date it will be discussed. One line promising a reply within a stated number of working days. The experience line stated once. Freshers named as welcome if they are. Ten bullets or fewer, split into must-haves and nice-to-haves. Under 800 words. An equal-opportunity line. A short first-90-days section.
+## How it works
+
+```mermaid
+flowchart LR
+  A[75 coded postings] --> B[Seven candidate-facing checks]
+  B --> C[Score each posting<br/>out of 7]
+  C --> D[Rank and read<br/>top and bottom]
+  D --> E[Findings:<br/>mean 2.7, zero reply promises]
+  D --> F[Rewrite standard<br/>8 rules in cost order]
+classDef data fill:#0B1F2A,color:#FFFFFF,stroke:none
+classDef proc fill:#1B9AAA,color:#FFFFFF,stroke:none
+classDef out fill:#FF4D2E,color:#FFFFFF,stroke:none
+classDef alt fill:#7B2FF7,color:#FFFFFF,stroke:none
+class A data
+class B,C,D proc
+class E,F out
+```
+
+## What's in the repo
+
+| File | What it is |
+| --- | --- |
+| `candidate-experience-audit.pdf` | Checks, pass rates, score distribution, best and worst, rewrite standard |
+| `charts/candidate-experience-scores.png` | Score distribution chart |
 
 ## Limitations
 
-The audit scores what a posting contains, not how good the job is, and it cannot see whether the company actually replies. Seven checks is a short instrument: reproducible and fair across boards, but not a validated measure of candidate experience. The corpus is 75 public postings from one week, which describes this sample rather than the market.
+The audit scores what a posting contains, not how good the job is, and it cannot see whether the company actually replies. Seven checks is a short instrument: reproducible and fair across boards, but not a validated measure of candidate experience.
