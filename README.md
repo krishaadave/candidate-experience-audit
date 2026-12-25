@@ -31,7 +31,7 @@ Candidate experience is usually measured after the fact, with a survey sent to p
 | Salary figure or band published | 13% |
 | Response timeline promised | **0%** |
 | Freshers explicitly welcome | 25% |
-| Stated experience two years or less | 87% |
+| Does not ask for more than two years | 87% |
 | Equal-opportunity statement | 13% |
 | Ten requirement bullets or fewer | 64% |
 | Under 800 words | 71% |
@@ -54,7 +54,7 @@ The 75-posting audit is one day's snapshot. The same boards were collected again
 | Salary or band published | 13% | 64% | 100% | 25% |
 | Response timeline promised | 0% | 2% | 5% | 0% |
 | Freshers explicitly welcome | 25% | 52% | 59% | 45% |
-| Experience line stated | 87% | 81% | 68% | 95% |
+| Experience line stated | 80% | 81% | 68% | 95% |
 | Equal-opportunity line | 13% | 12% | 0% | 25% |
 | Ten bullets or fewer | 64% | 52% | 86% | 15% |
 | Under 800 words | 71% | 88% | 91% | 85% |
